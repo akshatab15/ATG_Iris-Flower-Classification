@@ -1,40 +1,54 @@
+
 # Iris Flower Classification
 
-## 1. Project Overview
-The Iris Flower Classification project aims to classify Iris flowers into three species: Setosa, Versicolor, and Virginica using Machine Learning techniques.
+## Project Overview
+This project uses Machine Learning to classify Iris flowers into three species: Setosa, Versicolor, and Virginica.
 
-## 2. Project Objectives
-- Understand the Iris dataset.
-- Perform Exploratory Data Analysis (EDA).
-- Clean and preprocess the dataset.
-- Visualize flower features.
-- Build a Machine Learning classification model.
-- Evaluate model performance and accuracy.
-
-## 3. Tools and Technologies
-- Python 3.15
-- VS Code
+## Technologies Used
+- Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Git and GitHub
+- Joblib
 
-## 4. Project Deliverables
-1. Dataset exploration and analysis.
-2. Data cleaning and visualization.
-3. Trained classification model.
-4. Model evaluation report.
-5. Final project source code.
+## Dataset Information
+- Original Records: 150
+- Features: 4
+- Duplicate Records Removed: 1
+- Final Records: 149
 
-## 5. Current Progress
-- Python environment configured.
-- Required libraries installed.
-- Iris dataset loaded successfully.
-- Dataset analysis completed.
-- Duplicate records identified and removed.
-- Initial species visualization completed.
+## Data Analysis
+- Data exploration
+- Missing value checking
+- Duplicate removal
+- Statistical analysis
+- Species distribution
+- Pair Plot
+- Correlation Heatmap
 
-## 6. Expected Outcome
-A Machine Learning model that can predict the species of an Iris flower based on its sepal and petal measurements.
+## Machine Learning Model
+- Algorithm: Logistic Regression
+- Feature Scaling: StandardScaler
+- Training Samples: 119
+- Testing Samples: 30
+
+## Model Performance
+Accuracy: 93.33%
+
+## Prediction
+The model predicts the Iris flower species using sepal and petal measurements.
+
+## How to Run
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Run:
+
+python main.py
+
+## Author
+Akshata Bhoje
